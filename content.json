@@ -1,1 +1,7 @@
-{"title":"机械动作示意 · T0","cover":"media/cover.png","preview":"media/preview.webm","video":"media/film.webm","pdf":"media/sample.pdf"}
+{
+  "title": "机械动作示意 · T0 第二版",
+  "cover": "/media/v2-cover.png",
+  "preview": "/media/v2-preview.webm",
+  "video": "/media/v2-film.webm",
+  "pdf": "/media/v2-sample.pdf"
+}
