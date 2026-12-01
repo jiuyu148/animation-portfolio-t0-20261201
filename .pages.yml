@@ -1,0 +1,14 @@
+media:
+  input: media
+  output: /media
+content:
+  - name: portfolio
+    label: 测试作品
+    type: file
+    path: content.json
+    fields:
+      - { name: title, label: 片名, type: string }
+      - { name: cover, label: 封面, type: image }
+      - { name: preview, label: 静音预览, type: file }
+      - { name: video, label: 正片, type: file }
+      - { name: pdf, label: 简历 PDF, type: file }
